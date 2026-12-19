@@ -18,6 +18,29 @@ The project provides a user-friendly interface for students and administrators t
 - Light and Dark Theme
 - KLU AI Assistant Interface
 - Responsive and User-Friendly Design
+## 📸 Project Screenshots
+
+### Student Login
+![Home Page](screenshots/Homepage.png)
+
+### Admin Login
+![Admin Login](screenshots/adminlogin.png)
+
+### Student Dashboard
+![Studentlogin](screenshots/studentlogin.png)
+
+### Voting Page
+![votingpage](screenshots/votingpage.png)
+
+### Feedback Page
+![ObservedDahboard](screenshots/observerdashboard.png)
+
+### Admin Dashboard
+![admindashboard](screenshots/admindashboard.png)
+
+### login page
+![loginpage](screenshots/loginpage.png)
+
 
 ## 🛠️ Technologies Used
 
